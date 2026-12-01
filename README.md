@@ -27,33 +27,32 @@
 Here is a quick overview of my professional background, technical interests, projects and career goals.
 
 
+
 profile = {
     "name": "Pushpa Neupane",
-
-    "degree": "Master's in Communication Technology — Specialisation in Network and Distributed Systems",
-
-    "background": "Entry-Level Data Professional | Self-Directed Learning & Projects",
+    "degree": "MSc in Communication Technology — Network and Distributed Systems",
+    "background": "Entry-Level Data Professional",
 
     "experience": [
         "Supply Chain KPI Dashboard — Python, SQL, Tableau",
-        "Financial Performance & Margin Analysis — Power BI, DAX",
-        "Telecom Customer Churn Prediction — Python, Machine Learning",
+        "Financial Performance Analysis — Power BI, DAX",
+        "Telecom Customer Churn Prediction — Python, ML",
         "Agentic AI — Python, Pydantic, Ollama",
-        "I Reduce CO₂ — Sustainable Transport Analytics, TechLabs"
+        "I Reduce CO2 — Sustainable Transport Analytics"
     ],
 
     "focus": [
         "Data Analytics",
         "Business Intelligence",
         "Python & SQL",
-        "Power BI & Data Visualisation",
+        "Power BI",
         "Data Management",
         "Agentic AI & Machine Learning"
     ],
 
-    "seeking": "Junior Data Analyst | BI Analyst | Data Management | Entry-Level Data Science — Denmark",
+    "seeking": "Junior Data Analyst | BI Analyst | Data Management | Entry-Level Data Science",
 
-    "availability": "Immediately Available · Open to Full-Time Opportunities",
+    "availability": "Immediately Available | Open to Full-Time Opportunities",
 
     "location": "Copenhagen, Denmark",
 
@@ -63,5 +62,3 @@ profile = {
 
     "linkedin": "https://linkedin.com/in/pushpaneupane-5759a6263"
 }
-
-
