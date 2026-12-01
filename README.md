@@ -28,6 +28,11 @@ Here is a quick overview of my professional background, technical interests, pro
 
 
 
+## 👩‍💻 About Me
+
+Here is a quick overview of my professional background, technical interests, projects and career goals.
+
+```python
 profile = {
     "name": "Pushpa Neupane",
     "degree": "MSc in Communication Technology — Network and Distributed Systems",
@@ -62,3 +67,4 @@ profile = {
 
     "linkedin": "https://linkedin.com/in/pushpaneupane-5759a6263"
 }
+```
