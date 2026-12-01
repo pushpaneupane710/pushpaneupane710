@@ -22,6 +22,14 @@
 
 
 
+## 👩‍💻 About Me
+
+Here is a quick overview of my professional background, technical interests, projects and career goals.
+
+<details>
+<summary><b>📋 View My Profile (Python Dictionary)</b></summary>
+
+```python
 
 profile = {
     "name": "Pushpa Neupane",
@@ -59,3 +67,10 @@ profile = {
 
     "linkedin": "https://linkedin.com/in/pushpaneupane-5759a6263"
 }
+
+
+```
+
+</details>
+
+
