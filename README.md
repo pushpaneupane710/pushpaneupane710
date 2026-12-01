@@ -15,6 +15,6 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/LOCATION-COPENHAGEN%2C%20DENMARK-65A30D?style=flat-square&logo=googlemaps&logoColor=white" />
+  <img src="https://img.shields.io/badge/LOCATION-%20DENMARK-65A30D?style=flat-square&logo=googlemaps&logoColor=white" />
   <img src="https://img.shields.io/badge/STATUS-OPEN%20TO%20WORK-32CD32?style=flat-square&logo=checkmarx&logoColor=white" />
 </p>
