@@ -1,16 +1,20 @@
-# Pushpa Neupane
+<img width="2172" height="724" alt="image" src="https://github.com/user-attachments/assets/5206e731-6134-4d90-82c7-b7b9974e5554" />
 
-Data Analyst | Data Scientist
 
-**Key Skills:**
-- Python (Numpy, Pandas, Matplotlib, Seaborn)
-- SQL
-- Machine Learning
-- Databricks
-- Cloud Platforms (e.g., Streamlit Cloud, AWS)
-- FastAPI
 
-**Contact:**
-- Email: pushpaneupane710@example.com
-- LinkedIn: https://www.linkedin.com/in/pushpa-neupane-5759a6263
-- Portfolio:  https://pushpaneupane710.github.io/ 
+<p align="center">
+  <a href="https://pushpaneupane710.github.io/">
+    <img src="https://img.shields.io/badge/PORTFOLIO-VISIT%20WEBSITE-55EAD4?style=flat-square&logo=github&logoColor=black" />
+  </a>
+  <a href="https://www.linkedin.com/in/pushpaneupane-5759a6263/">
+    <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:pushpaneupane710@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-CONTACT%20ME-D14836?style=flat-square&logo=gmail&logoColor=white" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/LOCATION-COPENHAGEN%2C%20DENMARK-65A30D?style=flat-square&logo=googlemaps&logoColor=white" />
+  <img src="https://img.shields.io/badge/STATUS-OPEN%20TO%20WORK-32CD32?style=flat-square&logo=checkmarx&logoColor=white" />
+</p>
