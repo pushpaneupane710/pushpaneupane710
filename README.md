@@ -6,7 +6,7 @@
   <a href="https://pushpaneupane710.github.io/">
     <img src="https://img.shields.io/badge/PORTFOLIO-VISIT%20MY%20WEBSITE-55EAD4?style=for-the-badge&logo=github&logoColor=black" />
   </a>
-  <a href="https://www.linkedin.com/in/pushpaneupane-5759a6263/">
+  <a href="https://www.linkedin.com/in/pushpa-neupane-5759a6263/">
     <img src="https://img.shields.io/badge/LINKEDIN-LET'S%20CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="mailto:pushpaneupane710@gmail.com">
