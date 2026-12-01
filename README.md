@@ -22,10 +22,6 @@
 
 
 
-## 👩‍💻 About Me
-
-Here is a quick overview of my professional background, technical interests, projects and career goals.
-
 
 
 ## 👩‍💻 About Me
@@ -36,14 +32,13 @@ Here is a quick overview of my professional background, technical interests, pro
 profile = {
     "name": "Pushpa Neupane",
     "degree": "MSc in Communication Technology — Network and Distributed Systems",
-    "background": "Entry-Level Data Professional",
 
-    "experience": [
+    "Projects": [
         "Supply Chain KPI Dashboard — Python, SQL, Tableau",
         "Financial Performance Analysis — Power BI, DAX",
         "Telecom Customer Churn Prediction — Python, ML",
         "Agentic AI — Python, Pydantic, Ollama",
-        "I Reduce CO2 — Sustainable Transport Analytics"
+        "Agentic AI with Agno - Python, Groq, DuckDuckGoTools, yfinancetools"
     ],
 
     "focus": [
@@ -52,6 +47,7 @@ profile = {
         "Python & SQL",
         "Power BI",
         "Data Management",
+        "Data Science",
         "Agentic AI & Machine Learning"
     ],
 
@@ -59,7 +55,7 @@ profile = {
 
     "availability": "Immediately Available | Open to Full-Time Opportunities",
 
-    "location": "Copenhagen, Denmark",
+    "location": "Denmark- Ready to relocate",
 
     "portfolio": "https://pushpaneupane710.github.io/",
 
