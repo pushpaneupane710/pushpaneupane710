@@ -1,20 +1,22 @@
+
 <img width="2172" height="724" alt="image" src="https://github.com/user-attachments/assets/5206e731-6134-4d90-82c7-b7b9974e5554" />
+
 
 
 
 <p align="center">
   <a href="https://pushpaneupane710.github.io/">
-    <img src="https://img.shields.io/badge/PORTFOLIO-VISIT%20WEBSITE-55EAD4?style=flat-square&logo=github&logoColor=black" />
+    <img src="https://img.shields.io/badge/PORTFOLIO-VISIT%20MY%20WEBSITE-55EAD4?style=for-the-badge&logo=github&logoColor=black" />
   </a>
   <a href="https://www.linkedin.com/in/pushpaneupane-5759a6263/">
-    <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/LINKEDIN-LET'S%20CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="mailto:pushpaneupane710@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-CONTACT%20ME-D14836?style=flat-square&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/EMAIL-CONTACT%20ME-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/LOCATION-%20DENMARK-65A30D?style=flat-square&logo=googlemaps&logoColor=white" />
-  <img src="https://img.shields.io/badge/STATUS-OPEN%20TO%20WORK-32CD32?style=flat-square&logo=checkmarx&logoColor=white" />
+  <img src="https://img.shields.io/badge/LOCATION-DENMARK-65A30D?style=for-the-badge&logo=googlemaps&logoColor=white" />
+  <img src="https://img.shields.io/badge/STATUS-OPEN%20TO%20WORK-32CD32?style=for-the-badge&logo=checkmarx&logoColor=white" />
 </p>
