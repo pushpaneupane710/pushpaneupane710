@@ -64,3 +64,41 @@ profile = {
     "linkedin": "https://linkedin.com/in/pushpaneupane-5759a6263"
 }
 ```
+
+
+
+
+## 🎯 Current Focus
+
+| **Area** | **What I'm Learning & Building** |
+|---|---|
+| 📊 **Data Analytics & BI** | Developing interactive dashboards, analysing business performance, identifying trends and communicating data-driven insights using Power BI and Python |
+| 🐍 **Python & SQL** | Strengthening Python, Pandas, SQL, database management and ETL workflows for practical data analysis |
+|  **EDA & FE** | Strengthening Exploratory Data Analysis (EDA), Feature Engineering (FE) |
+| 🤖 **Machine Learning** | Exploring classification, regression, cost function, model evaluation using Scikit-learn |
+| 🧠 **Agentic AI & LLMs** | Building AI agents using Python, Pydantic, Ollama and Agno; learning tool calling, orchestration, RAG and multi-agent systems |
+| 🌱 **Sustainability & Data Science** | Curretly Working on "I Reduce CO₂" project — a data-driven CO2 prediction for Kathmandu Valley, Nepal |
+| 🇩🇰 **Danish Language** | Learning Danish at UCplus — Prøve i Dansk 2, Module 1; improving vocabulary, grammar, writing and everyday conversations |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
