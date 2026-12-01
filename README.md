@@ -99,14 +99,12 @@ profile = {
 
 **Methods:** Data Cleaning · Data Transformation · Exploratory Data Analysis (EDA) · ETL · Statistical Analysis · KPI Development · Business Insights
 
-### 🤖 Machine Learning & AI
+### 🤖 Machine Learning
 
 ![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 ![Python](https://img.shields.io/badge/Machine_Learning-3776AB?style=flat-square&logo=python&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
-![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white)
 
-**Methods:** Classification · Regression · Customer Churn Prediction · Model Evaluation · Feature Engineering · AI Agents · Tool Calling · Agent Orchestration · Prompt Engineering
+**Methods:** Classification · Regression · Model Evaluation · Feature Engineering 
 
 ### 💬 LLMs & Agentic AI
 
@@ -114,13 +112,11 @@ profile = {
 ![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 
-**Methods:** Agentic Workflows · LLM Integration · Function Calling · Thought–Action–Observation · Multi-Agent Concepts · Local LLM Inference · RAG Concepts
+**Methods:** AI Agents · Tool Calling · Agent Orchestration · Prompt Engineering · Agentic Workflows · LLM Integration · Function Calling · Thought–Action–Observation · Multi-Agent Concepts · Local LLM Inference · 
 
 ### 📈 Data Visualisation & Business Intelligence
 
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
 ![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white)
 ![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square&logo=python&logoColor=white)
