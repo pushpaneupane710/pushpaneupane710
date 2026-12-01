@@ -31,7 +31,7 @@ Here is a quick overview of my professional background, technical interests, pro
 ```python
 profile = {
     "name": "Pushpa Neupane",
-    "degree": "MSc in Communication Technology — Network and Distributed Systems",
+    "degree": "MSc in Communication Technology — Network and Distributed Systems, Aalborg University, Denmark",
 
     "Projects": [
         "Supply Chain KPI Dashboard — Python, SQL, Tableau",
