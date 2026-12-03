@@ -42,6 +42,7 @@ profile = {
     ],
 
     "focus": [
+        "ELT/ ETL pipeline",
         "Data Analytics",
         "Business Intelligence",
         "Python & SQL",
@@ -51,7 +52,7 @@ profile = {
         "Agentic AI & Machine Learning"
     ],
 
-    "seeking": "Junior Data Analyst | BI Analyst | Data Management | Entry-Level Data Science",
+    "seeking": "Data Analyst | BI Analyst | Data Management | Entry-Level Data Science",
 
     "availability": "Immediately Available | Open to Full-Time Opportunities",
 
@@ -72,6 +73,7 @@ profile = {
 
 | **Area** | **What I'm Learning & Building** |
 |---|---|
+| **ELT/ETL Pipeline** | built ETL pipeline using Python, SQLite for Weather API |
 | 📊 **Data Analytics & BI** | Developing interactive dashboards, analysing business performance, identifying trends and communicating data-driven insights using Power BI and Python |
 | 🐍 **Python & SQL** | Strengthening Python, Pandas, SQL, database management and ETL workflows for practical data analysis |
 |  **EDA & FE** | Strengthening Exploratory Data Analysis (EDA), Feature Engineering (FE) |
@@ -98,6 +100,12 @@ profile = {
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
 **Methods:** Data Cleaning · Data Transformation · Exploratory Data Analysis (EDA) · ETL · Statistical Analysis · KPI Development · Business Insights
+
+### ⚙️ ETL
+
+**Methods:** Data Extraction · Data Transformation · Data Loading · API Integration · Data Validation · Data Quality Checks · Pipeline Automation
+
+
 
 ### 🤖 Machine Learning
 
